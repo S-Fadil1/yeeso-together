@@ -13,3 +13,4 @@ Concepts I found in this book:
   
 My feedback: *I found this book too general, it didn't give me ideas to work*
 
+Hi ! 
