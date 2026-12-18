@@ -13,4 +13,14 @@ Concepts I found in this book:
   
 My feedback: *I found this book too general, it didn't give me ideas to work*
 
-Hi ! 
+## The Four Agreements
+author: Don Miguel Ruiz
+
+reader: *peter*
+
+Concept I found in this book:
+- How to be a better person by take care of what I say and how I see the world
+
+My feedback: *From the first time I read this book, I feel the change in my personality. And anytime I read it again, I fell better again.*
+
+
